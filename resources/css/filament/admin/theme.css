@@ -1,0 +1,56 @@
+@import "../../../../vendor/filament/filament/resources/css/theme.css";
+
+/* ===== SIDEBAR ===== */
+.fi-sidebar {
+    @apply bg-primary-50 border-none shadow-none dark:bg-[#1a1a1a];
+}
+
+.fi-sidebar-item-grouped-border-part-not-first,
+.fi-sidebar-item-grouped-border-part-not-last {
+    @apply hidden;
+}
+
+.fi-sidebar-item.fi-active > a {
+    @apply border-l-4 border-primary-500 rounded-none bg-transparent -ml-4 pl-4.5;
+}
+
+.fi-sidebar-item:not(.fi-active) > a:hover {
+    @apply border-l-4 border-primary-500 rounded-none bg-transparent -ml-4 pl-4.5;
+}
+
+/* ===== TOPBAR ===== */
+.fi-topbar {
+    @apply bg-primary-50 border-none ring-0 shadow-none dark:bg-[#1a1a1a];
+}
+
+/* ===== BODY ===== */
+.fi-body {
+    @apply bg-primary-50 border-none shadow-none dark:bg-[#1a1a1a];
+}
+
+/* ===== MAIN ===== */
+.fi-main {
+    @apply bg-white rounded-tl-3xl w-full max-w-full dark:bg-[#0f0f0f] dark:overflow-hidden;
+}
+
+/* ===== TABLE ===== */
+.fi-ta-table {
+    @apply divide-transparent;
+}
+
+.fi-ta-header-toolbar {
+    @apply border-transparent;
+}
+
+.fi-ta-header-cell {
+    @apply text-gray-500 dark:text-gray-400;
+}
+
+.fi-input-wrp {
+    @apply shadow-none;
+}
+
+/* .fi-section-content-ctn {
+    @apply ring-gray-200;
+    box-shadow: -2px 2px 6px rgba(0, 0, 0, 0.06), 2px 2px 6px rgba(0, 0, 0, 0.06);
+} */
